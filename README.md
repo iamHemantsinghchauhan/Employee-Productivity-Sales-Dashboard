@@ -26,4 +26,4 @@ The objective of this project is to transform raw HR data into actionable insigh
 - Data Modeling  
 - DAX Measures  
 - Interactive Visualizations  
-- KPI Cards & Slicers
+
