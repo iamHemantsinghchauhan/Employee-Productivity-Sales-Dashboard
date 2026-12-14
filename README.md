@@ -24,6 +24,5 @@ The objective of this project is to transform raw HR data into actionable insigh
 ## 🛠 Tools & Technologies Used
 - Power BI Desktop  
 - Data Modeling  
-- DAX Measures  
 - Interactive Visualizations  
 
